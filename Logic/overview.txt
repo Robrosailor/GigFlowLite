@@ -1,0 +1,18 @@
+Phase 1 (Now)
+Java Console App
+|
+|-- Learn Java Fundamentals
+|-- Build Business Logic
+|
+v
+
+Phase 2
+Android App
+|
+|-- Reuse Classes
+|-- Add Android Screens
+|
+v
+
+Phase 3
+Publish to Google Play

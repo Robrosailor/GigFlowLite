@@ -1,0 +1,6 @@
+# Ignore compiled Java files.
+*.class
+
+# Igonore VS Code settings
+.vscode/
+

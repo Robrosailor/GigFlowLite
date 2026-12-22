@@ -1,0 +1,338 @@
+=========================================
+GIGFLOW LITE
+JAVA PORTFOLIO PROJECT
+=========================================
+
+PROJECT GOAL
+
+Create a Java application for gig workers to track:
+
+- Income
+- Expenses
+- Mileage
+- Tax Estimates
+- Reports
+
+=========================================
+WEEK 1 - FOUNDATION
+=========================================
+
+SESSION 1
+
+[ x] Create GigFlowLite project
+
+[ x] Create Main.java
+
+[x ] Create Transaction.java
+
+[ x] Add fields
+
+    String date
+    String description
+    double amount
+
+[x ]Create constructor
+
+[x ] Create printTransaction() method
+
+-----------------------------------------
+
+SESSION 2
+
+[x ] Create Income.java
+
+[ x] Inherit from Transaction
+
+[x ] Create constructor
+
+[ x] Test Income objects
+
+Example:
+
+Income paycheck =
+new Income(
+"12/10/2026",
+"DoorDash",
+150.00);
+
+-----------------------------------------
+
+SESSION 3
+
+[ x] Create Expense.java
+
+[x ] Inherit from Transaction
+
+[ x] Create constructor
+
+[ x] Test Expense objects
+
+Example:
+
+Expense gas =
+new Expense(
+"12/10/2026",
+"Gas",
+40.00);
+
+-----------------------------------------
+
+SESSION 4
+
+[x ] Learn ArrayList
+
+[ x] Create ArrayList<Income>
+
+[ x] Create ArrayList<Expense>
+x
+[ x] Add transactions
+
+[ x] Print all transactions
+
+=========================================
+WEEK 1 COMPLETE WHEN:
+=========================================
+
+[ x] Add Income
+
+[ x] Add Expense
+
+[x ] Display Income
+
+[ x] Display Expense
+
+=========================================
+WEEK 2 - REPORTS
+=========================================
+
+SESSION 1
+
+[ x] Create getTotalIncome()
+
+[ x] Use loop
+
+[ x] Use accumulator variable
+
+-----------------------------------------
+
+SESSION 2
+
+[ x] Create getTotalExpenses()
+
+[ x] Sum expense values
+
+-----------------------------------------
+
+SESSION 3
+
+[ x] Create getProfit()
+
+Formula:
+
+Profit =
+Total Income -
+Total Expenses
+
+-----------------------------------------
+
+SESSION 4
+
+[x ] Build menu system
+
+Menu
+
+1 Add Income
+2 Add Expense
+3 View Report
+4 Exit
+
+[ x] Learn switch statement
+
+[ x] Learn user input
+
+=========================================
+WEEK 2 COMPLETE WHEN:
+=========================================
+
+[x ] User can add income
+
+[x ] User can add expenses
+
+[x ] User can view profit
+
+[x ] User can navigate menu
+
+=========================================
+WEEK 3 - FILE STORAGE
+=========================================
+
+SESSION 1
+
+[ ] Learn FileWriter
+
+[ ] Save income data
+
+-----------------------------------------
+
+SESSION 2
+
+[ ] Learn Scanner with files
+
+[ ] Load saved data
+
+-----------------------------------------
+
+SESSION 3
+
+[ ] Create saveData()
+
+[ ] Create loadData()
+
+-----------------------------------------
+
+SESSION 4
+
+[ ] Test data persistence
+
+[ ] Close application
+
+[ ] Reopen application
+
+[ ] Verify saved records
+
+=========================================
+WEEK 3 COMPLETE WHEN:
+=========================================
+
+[ ] Data saves correctly
+
+[ ] Data loads correctly
+
+[ ] User records remain after restart
+
+=========================================
+WEEK 4 - SELLABLE FEATURES
+=========================================
+
+SESSION 1
+
+[ ] Add Categories
+
+Food
+Gas
+Maintenance
+Insurance
+Phone
+Supplies
+
+-----------------------------------------
+
+SESSION 2
+
+[ ] Create Mileage.java
+
+Fields:
+
+date
+miles
+
+[ ] Store mileage records
+
+-----------------------------------------
+
+SESSION 3
+
+[ ] Create tax estimator
+
+Formula:
+
+Estimated Tax =
+Income * 0.25
+
+-----------------------------------------
+
+SESSION 4
+
+[ ] Refactor code
+
+[ ] Remove bugs
+
+[ ] Improve output formatting
+
+=========================================
+FINAL VERSION
+=========================================
+
+Project Structure
+
+GigFlowLite/
+
+Main.java
+
+Transaction.java
+
+Income.java
+
+Expense.java
+
+Mileage.java
+
+GigFlowManager.java
+
+income.txt
+
+expenses.txt
+
+mileage.txt
+
+=========================================
+PHASE 2 - ANDROID VERSION
+=========================================
+
+[ ] Install Android Studio
+
+[ ] Create Android Project
+
+[ ] Reuse Java model classes
+
+[ ] Add Dashboard screen
+
+[ ] Add Income screen
+
+[ ] Add Expense screen
+
+[ ] Add Mileage screen
+
+[ ] Add Reports screen
+
+=========================================
+PHASE 3 - SELL ONLINE
+=========================================
+
+[ ] Design logo
+
+[ ] Create screenshots
+
+[ ] Write user guide
+
+[ ] Publish on Gumroad
+
+[ ] Publish on Itch.io
+
+[ ] Publish on Google Play
+
+=========================================
+LONG TERM GOAL
+=========================================
+
+GigFlow Lite
+
+-> Android App
+
+-> Paid Version
+
+-> Subscription Features
+
+-> SaaS Website
+
+-> Real Business
